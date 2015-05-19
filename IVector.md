@@ -16,14 +16,16 @@ IVector extends IArray
 
 ###Actions
 
-| Action                                 | Description                                              |
-|----------------------------------------|----------------------------------------------------------|
-| `cross.with(vector: IArray):  IVector` | Calculates the cross product for the two vectors given.  |
-| `dot.with(vector: IArray): number`     | Calculates the dot product for the two vectors given.    |
-| `project.along(normal: IArray): IVector` | Returns the projection of the vector onto the normal.  |
+| Action                                   | Description                                                |
+|------------------------------------------|------------------------------------------------------------|
+| `cross.with(vector: IArray):  IVector`   | Calculates the cross product for the two vectors given.    |
+| `dot.with(vector: IArray): number`       | Calculates the dot product for the two vectors given.      |
+| `project.along(normal: IArray): IVector` | Returns the projection of the vector onto the normal.      |
 | `project.plane(normal: IArray): IVector` | Returns the rejection of the vector onto the plane normal. |
-| `size.of(length: number): IVector`     | Returns a vector of the given length pointing in the same direction. |
-| `size.by(factor: number): IVector`     | Returns a vector who's size is multiplied by the factor. |
+| `size.of(length: number): IVector`       | Returns a vector of the given length pointing in the same direction. |
+| `size.by(factor: number): IVector`       | Returns a vector whose size is multiplied by the factor.   |
+| `size.at.least(length: number): IVector` | Returns a vector whose size is no shorter than length.     |
+| `size.at.most(length: number): IVector`  | Returns a vector whose size is no longer than length.      |
 
 ###Example
 
