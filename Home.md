@@ -15,7 +15,7 @@ The returned interfaces then reveal methods that be used to calculate a new vect
 ```typescript
 var v1: number[] = [1, 2, 3],
     v2: number[] = [4, 5, 6],
-    vr: number[] = Vector.from(v1, v2).dot();
+    result: number = Vector.from(v1)dot.with(v2);
 ```
 
 ```typescript
