@@ -10,7 +10,7 @@ IVector extends Array<number>, IVectorOperator
 | `as(func: IFunction): IVector` | Calls func for each element of the vector, inserting the return value into a new vector at the corrisponding location |
 | `inverse(): IVector`           | Finds the inverse of the vector.                                  |
 | `size(): number`               | Finds the length of the vector.                                   |
-| `unit(): IVector`              | Normalises the vector, returning a unit vector with a size of 1.  |
+| `unit(): IVector`              | Normalises the vector, returning a unit vector with a size of 1. This is the same as `size.of(1)`. |
 
 ###Actions
 
