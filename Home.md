@@ -21,7 +21,7 @@ var v1: number[] = [1, 2, 3],
 ```typescript
 var v1: number[] = [1, 2, 3],
     v2: number[] = [4, 5, 6],
-    vr: number[] = Vector.from(v1).with(v2).to((v1, v2) => v1 + v2);
+    vr: number[] = Vector.from(v1).with(v2).as((v1, v2) => v1 + v2);
 ```
 
 Throughout the documentation, examples like those above are given for functions, and the result of an operation is shown as an array.
