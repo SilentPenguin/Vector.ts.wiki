@@ -2,7 +2,7 @@
 IVector extends IArray
 ```
 
-`IVector` is a container that extends array. This interface extends [`IVectorOperator`](./IVectorOperator) allowing element actions to be performed on a single vector. This container can be treated as an array, but includes extra functionality that assume the array is a vector.
+`IVector` is a container that extends array. This interface extends [`IArray`](./IVectorOperator) allowing this container to be treated as an array, but with extra functionality that assume the array is a vector.
 
 ###Methods
 | Method                         | Description                                                       |
