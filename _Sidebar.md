@@ -4,6 +4,4 @@
 
 ### [IVector](./IVector)
 
-### [IVectorOperator](./IVectorOperator)
-
-### [IPairOperator](./IPairOperator)
+### [IVectorContainer](./IVectorContainer)
