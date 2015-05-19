@@ -27,7 +27,7 @@ IVector extends IArray
 
 ```typescript
 var v: Vector.IVector = Vector.from(2, 1, 4).as(v => v + 1); //[3, 2, 5]
-var l: number = v.size();                                    //size approximately 6.164
+var l: number = v.size();                        //size approximately 6.164
 var inverse: number[] = v.inverse();                         //[-3, -2, -5]
 var v1: Vector.IVector = v.size.by(2);                       //[4, 2, 8]
 var v2: Vector.IVector = Vector.from(2, 1, 4).to(2, 0, 5);   //[0, -1, 1]
