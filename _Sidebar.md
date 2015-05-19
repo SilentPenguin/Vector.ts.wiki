@@ -6,4 +6,6 @@
 
 ### [IVector](./IVector)
 
+### [IInterpolation](./IInterpolation)
+
 ### [IVectorContainer](./IVectorContainer)
