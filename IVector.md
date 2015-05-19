@@ -7,25 +7,27 @@ IVector extends Array<number>, IVectorOperator
 ###Methods
 | Method                         | Description                                                       |
 |--------------------------------|-------------------------------------------------------------------|
-| `add(vector: IVector): IVector`| Finds the vector to move the first by the second given amount.    |
+| `add(vector: IArray): IVector` | Finds the vector to move the first by the second given amount.    |
 | `as(func: IFunction): IVector` | Calls func for each element of the vector, inserting the return value into a new vector at the corrisponding location |
 | `inverse(): IVector`           | Finds the inverse of the vector.                                  |
 | `size(): number`               | Finds the length of the vector.                                   |
-| `to(vector: IVector): IVector` | Finds the vector from the first, to the second given vector.      |
+| `to(vector: IArray): IVector`  | Finds the vector from the first, to the second given vector.      |
 | `unit(): IVector`              | Normalises the vector, returning a unit vector with a size of 1. This is the same as `size.of(1)`. |
 
 ###Actions
 
 | Action                                  | Description                                              |
 |-----------------------------------------|----------------------------------------------------------|
-| `cross.with(vector: IVector):  IVector` | Calculates the cross product for the two vectors given.  |
-| `dot.with(vector: IVector): number`     | Calculates the dot product for the two vectors given.    |
+| `cross.with(vector: IArray):  IVector` | Calculates the cross product for the two vectors given.  |
+| `dot.with(vector: IArray): number`     | Calculates the dot product for the two vectors given.    |
 | `size.of(length: number): IVector`      | Returns a vector of the given length pointing in the same direction. |
 
 ###Example
 
 ```typescript
-var v: Vector.IVector = Vector.from(2, 1, 4).to(v => v + 1); //[3, 2, 5]
+var v: Vector.IVector = Vector.from(2, 1, 4).as(v => v + 1); //[3, 2, 5]
 var l: number = v.size(); //size approximately 6.164
 var inverse: number[] = v.inverse(); //[-3, -2, -5]
+var v1: Vector.IVector = Vector.from(2, 1, 4).to(2, 0, 5); //[0, -1, 1]
+var v2: Vector.IVector = Vector.from(2, 1, 4).add(2, 0, 5); //[4, 1, 9]
 ```
