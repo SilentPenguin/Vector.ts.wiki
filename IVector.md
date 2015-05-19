@@ -18,6 +18,8 @@ IVector extends IArray
 
 | Action                                   | Description                                                |
 |------------------------------------------|------------------------------------------------------------|
+| `angle.with(vector: IArray):  IVector`   | Calculates the angle between the two vectors given.        |
+| `reflect.across(normal: IArray):  IVector` | Calculates the reflected vector for the given normal. The vector will point in the opposite direction, away from an imaginary face. |
 | `cross.with(vector: IArray):  IVector`   | Calculates the cross product for the two vectors given.    |
 | `dot.with(vector: IArray): number`       | Calculates the dot product for the two vectors given.      |
 | `project.along(normal: IArray): IVector` | Returns the projection of the vector onto the normal.      |
