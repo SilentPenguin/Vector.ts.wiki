@@ -8,7 +8,7 @@ Then you can easily import it into your typescript code as required, and referen
 
 ### Getting Started
 
-Vector.ts is primarily accessed using the [```from```](./From) function, exported in the Vector namespace. This function will accept various types of items, and then return an [`IVector`](./IVector), [`IPairContainer`](./IPairContainer) or [`IVectorContainer`](./IVectorOperator) as a result.
+Vector.ts is primarily accessed using the [```from```](./From) function, exported in the Vector namespace. This function will accept various types of items, and then return an [`IVector`](./IVector) as a result.
 
 The returned interfaces then reveal methods that be used to calculate a new vector, or return a property.
 
@@ -21,7 +21,7 @@ var v1: number[] = [1, 2, 3],
 ```typescript
 var v1: number[] = [1, 2, 3],
     v2: number[] = [4, 5, 6],
-    vr: number[] = Vector.from(v1, v2).to((v1, v2) => v1 + v2);
+    vr: number[] = Vector.from(v1).with(v2).to((v1, v2) => v1 + v2);
 ```
 
 Throughout the documentation, examples like those above are given for functions, and the result of an operation is shown as an array.
