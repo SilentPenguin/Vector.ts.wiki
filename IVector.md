@@ -1,5 +1,5 @@
 ```typescript
-IVector extends Array<number>, IVectorOperator
+IVector extends IArray
 ```
 
 `IVector` is a container that extends array. This interface extends [`IVectorOperator`](./IVectorOperator) allowing element actions to be performed on a single vector. This container can be treated as an array, but includes extra functionality that assume the array is a vector.
